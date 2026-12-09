@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+*.log
+audit.log
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg-info/
